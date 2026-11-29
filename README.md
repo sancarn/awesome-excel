@@ -126,6 +126,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 ### Courses
 
 - [SheetTutor](https://sheettutor.top/) - Free, no-signup Excel practice in an editable browser worksheet, with worked examples and downloadable workbooks.
+- [![o_paid]](#- "First 9 lessons free; later units are a paid plan") [formulastreak](https://formulastreak.com/learn) - Short formula lessons done in a working spreadsheet in the browser, each step checked as you go. Covers Excel and Google Sheets and says which Excel versions support each function.
 
 ### Misc
 
