@@ -126,6 +126,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 ### Courses
 
 - [SheetTutor](https://sheettutor.top/) - Free, no-signup Excel practice in an editable browser worksheet, with worked examples and downloadable workbooks.
+- [![o_paid]](#- "First 10 exercises are free with no account; the full course is a paid plan") [Nail Excel](https://nailexcel.com/) - Short formula and keyboard-shortcut exercises in a browser grid with a formula bar, fill handle and autocomplete. Each common wrong answer gets its own pre-written hint (for example text criteria without quotes, or the wrong VLOOKUP column index), and there are timed interview-style tests. Free to start: the first 10 exercises need no account.
 
 ### Misc
 
