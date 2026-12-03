@@ -125,7 +125,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 
 ### Courses
 
-- [SheetTutor](https://sheettutor.top/) - Free, no-signup Excel practice in an editable browser worksheet, with worked examples and downloadable workbooks.
+- [Excel Learning Comparison](https://sancarn.github.io/excel-learning-comparrison/) - Compare interactive courses for learning Excel formulas by cost, lesson content and how closely their practice sheets match desktop Excel.
 
 ### Misc
 
