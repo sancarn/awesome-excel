@@ -64,7 +64,9 @@ Keep the merit decision separate from improvement feedback. Fixing access, compa
 
 ## Suggesting a resource
 
-Open an issue or submit a pull request with:
+For interactive Excel formula courses and practice tools, see the [Excel formula learning resources submission policy](CONTRIBUTION.md#excel-formula-learning-resources).
+
+For other resources, open an issue or submit a pull request with:
 
 - A direct link to the resource or its original creator. Prefer the relevant workbook, release or tool over a general promotional page, and omit referral parameters.
 - A short, factual description of what it does and a specific explanation of what makes it worth including.
