@@ -47,6 +47,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 ### Power Query
 
 - ![GHStars](https://img.shields.io/github/stars/Hugoberry/powerquery-driverless?style&logo=github&label) [powerquery-driverless](https://github.com/Hugoberry/powerquery-driverless) - Free, Apache-2.0 Power Query M readers for SQLite, Access, DBF, SPSS, Stata and other binary formats without installed drivers. Best suited to modest file snapshots; format and host limitations apply.
+- ![GHStars](https://img.shields.io/github/stars/AllRates-Today/exchange-rate-api-examples?style&logo=github&label) [Exchange rates query](https://github.com/AllRates-Today/exchange-rate-api-examples/blob/main/excel/power-query.m) - MIT-licensed Power Query M script that loads the European Central Bank reference rates, about 30 currencies, for a base currency you choose. Needs internet access; no account or key.
 
 ## Addins
 
