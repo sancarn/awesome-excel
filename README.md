@@ -81,6 +81,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 
 ## Templates
 
+- ![GHStars](https://img.shields.io/github/stars/dapehe94/finance-ai-templates?style&logo=github&label) [Finance AI Templates](https://github.com/dapehe94/finance-ai-templates) - 26 free, macro-free Excel workbooks for accounting and finance teams (bank and supplier reconciliation, 13-week cash flow, bad-debt provision, depreciation, payroll tie-out), each with invented sample data and copy-paste prompts for ChatGPT, Claude or Copilot. MIT licence.
 - ![GHStars](https://img.shields.io/github/stars/TMailletFR/ProjectEngine?style&logo=github&label) [ProjectEngine](https://github.com/TMailletFR/ProjectEngine) - Open-source scheduling engine for Excel. Dependencies, calendars, and constraints calculate the critical path, float, Gantt, dashboard, and S-curve.
 
 ## Examples
