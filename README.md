@@ -101,6 +101,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 
 ## External Tools
 
+- [![o_paid]](#- "Free to build and preview. Publishing requires a subscription.") [CalcShip](https://calcship.com) - Converts an Excel workbook into a web calculator. Compares recalculated values with the results saved by Excel and flags differences by cell.
 - [OrgChartKit](https://orgchartkit.com/) - Free browser tool that turns Excel or CSV employee lists into editable PowerPoint org charts, with row-level reporting checks. No registration; up to 100 people per list.
 - [ExcelTool.io](https://www.exceltool.io/) - Free online tools to convert, view, edit, and repair Excel files. Most tools run in the browser.
 - [![o_paid]](#- "Free tier available; Pro is a one-time purchase") [Table to Excel (Export Button)](https://chromewebstore.google.com/detail/heiihlboddffjcbfmcfokgilkoecloph) - Browser extension for Chrome and Edge that exports supported web tables to XLSX or CSV, with automatic number and date conversion. Table processing runs locally in the browser.
