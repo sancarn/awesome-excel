@@ -104,6 +104,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 - [OrgChartKit](https://orgchartkit.com/) - Free browser tool that turns Excel or CSV employee lists into editable PowerPoint org charts, with row-level reporting checks. No registration; up to 100 people per list.
 - [ExcelTool.io](https://www.exceltool.io/) - Free online tools to convert, view, edit, and repair Excel files. Most tools run in the browser.
 - [![o_paid]](#- "Free tier available; Pro is a one-time purchase") [Table to Excel (Export Button)](https://chromewebstore.google.com/detail/heiihlboddffjcbfmcfokgilkoecloph) - Browser extension for Chrome and Edge that exports supported web tables to XLSX or CSV, with automatic number and date conversion. Table processing runs locally in the browser.
+- [Qiayan Excel to PDF](https://tools.qiayanai.com/tools/excel-to-pdf/) - Free browser-based tool that prints selected worksheets from an XLSX workbook to PDF with fit-to-one-page-wide options; files stay on the device. The first print downloads a layout engine of about 95 MB.
 
 ## Art
 
