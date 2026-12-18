@@ -62,6 +62,10 @@ Resources need not be perfect or feature-complete. Assess whether limitations un
 
 Keep the merit decision separate from improvement feedback. Fixing access, compatibility or implementation problems may allow reconsideration, but does not automatically make a resource awesome.
 
+## Reviewing a submission
+
+Use **include**, **exclude**, or **request changes** for each proposed resource and explain why. If you request changes, say what would make the submission worth reconsidering. Avoid “pass” as a verdict because readers can take it to mean either approval or rejection.
+
 ## Suggesting a resource
 
 For interactive Excel formula courses and practice tools, see the [Excel formula learning resources submission policy](CONTRIBUTION.md#excel-formula-learning-resources).
