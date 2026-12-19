@@ -82,6 +82,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 ## Templates
 
 - ![GHStars](https://img.shields.io/github/stars/TMailletFR/ProjectEngine?style&logo=github&label) [ProjectEngine](https://github.com/TMailletFR/ProjectEngine) - Open-source scheduling engine for Excel. Dependencies, calendars, and constraints calculate the critical path, float, Gantt, dashboard, and S-curve.
+- [FormulaSmith Templates](https://formulasmith.com/en/templates/) - 16 free XLSX templates (budget, invoice, timesheet, loan amortization and more) with live formulas, previewable in the browser before download.
 
 ## Examples
 
