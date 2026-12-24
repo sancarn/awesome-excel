@@ -135,6 +135,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 
 ## Development
 
+- [CalcReceipt worked example](https://github.com/israeldi/flamingo-api-examples/tree/main/calcreceipt/demo) - See why an XLSX reader can return 999 for a formula that adds 10 and 2. Compare saved formula results before and after LibreOffice recalculation in two free workbooks and a cell-by-cell report. No API key required for the example.
 - ![GHStars](https://img.shields.io/github/stars/Excel-DNA/ExcelDna?style&logo=github&label) [Excel-DNA](https://excel-dna.net/) - Excel-DNA is a free, open source, cross-platform, high-performance, native-based, C# Excel add-in framework.
 - ![GHStars](https://img.shields.io/github/stars/xlwings/xlwings?style&logo=github&label) [![o_paid]](#- "Open source; xlwings PRO is paid") [xlwings](https://www.xlwings.org/) - Call Python from Excel and Excel from Python, on Windows, macOS, and Excel on the web. Supports scripting and macros, NumPy and pandas, and UDFs on Windows. The open-source library is free; xlwings PRO is a paid tier.
 - ![GHStars](https://img.shields.io/github/stars/lucafrance/matita?style&logo=github&label) [matita](https://github.com/lucafrance/matita) - Python bindings for the live Office COM object model (Excel, Word, PowerPoint, Outlook), with a VBA-like API. Windows only; requires the Office apps.
