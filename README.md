@@ -106,6 +106,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 - [ExcelTool.io](https://www.exceltool.io/) - Free online tools to convert, view, edit, and repair Excel files. Most tools run in the browser.
 - [![o_paid]](#- "Free tier available; Pro is a one-time purchase") [Table to Excel (Export Button)](https://chromewebstore.google.com/detail/heiihlboddffjcbfmcfokgilkoecloph) - Browser extension for Chrome and Edge that exports supported web tables to XLSX or CSV, with automatic number and date conversion. Table processing runs locally in the browser.
 - [pdf2xlsx-checksum](https://github.com/GeunwooH/pdf2xlsx-checksum) - Open-source (MIT) Python command-line tool that converts ruled tables in PDFs to XLSX, one sheet per table, and adds a checksum sheet comparing each table's count and sum of numbers with the numbers read directly from the PDF text, so dropped or altered values are flagged. Scanned pages use OCR and are always flagged for manual review.
+- [ChatGPT to Excel](https://getramenai.com/chatgpt-to-excel/) - Free browser tool that saves the tables in a pasted ChatGPT, Claude or Gemini answer as an .xlsx, one sheet per table. Prices and percentages arrive as numbers, ZIP codes keep their zeros, and a total row that adds up becomes a formula. No registration; nothing is uploaded.
 
 ## Art
 
