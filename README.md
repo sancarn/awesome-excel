@@ -86,6 +86,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 
 ## Examples
 
+- ![GHStars](https://img.shields.io/github/stars/AdamAIliu/ai-business-decisions?style&logo=github&label) [Pricing an AI audio guide](https://github.com/AdamAIliu/ai-business-decisions/blob/main/en/lessons/22.md) - Should a museum pay per recording attempt or per approved track? Vary the number of free retakes in the [Excel workbook](https://github.com/AdamAIliu/ai-business-decisions/blob/main/tools/01-ai-pricing.xlsx) to see how each quote affects the museum’s budget and the studio’s margin. English and Chinese worksheets.
 - [Enigma-123](https://wjhladik.github.io/enigma-123.html) - An Enigma machine simulation built with worksheet formulas, using LET and dynamic arrays to model rotors and a plugboard.
 - [Project Euler 1-100 in Excel](https://www.reddit.com/r/excel/comments/1qyn9oy/i_solved_project_euler_problems_1100_entirely_in/) - Solutions to the first 100 Project Euler problems using only worksheet formulas and named LAMBDAs, including custom large-number arithmetic. Downloadable workbook; requires modern Excel.
 - ![GHStars](https://img.shields.io/github/stars/CarlKCarlK/excel-3d-robot-arm?style&logo=github&label) [Excel 2D & 3D Robot Arm](https://github.com/CarlKCarlK/excel-3d-robot-arm) - A playable workbook that models 2D and 3D robot arms with spreadsheet formulas, charts, form controls, and Solver.
@@ -106,7 +107,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 - [ExcelTool.io](https://www.exceltool.io/) - Free online tools to convert, view, edit, and repair Excel files. Most tools run in the browser.
 - [![o_paid]](#- "Free tier available; Pro is a one-time purchase") [Table to Excel (Export Button)](https://chromewebstore.google.com/detail/heiihlboddffjcbfmcfokgilkoecloph) - Browser extension for Chrome and Edge that exports supported web tables to XLSX or CSV, with automatic number and date conversion. Table processing runs locally in the browser.
 - [pdf2xlsx-checksum](https://github.com/GeunwooH/pdf2xlsx-checksum) - Open-source (MIT) Python command-line tool that converts ruled tables in PDFs to XLSX, one sheet per table, and adds a checksum sheet comparing each table's count and sum of numbers with the numbers read directly from the PDF text, so dropped or altered values are flagged. Scanned pages use OCR and are always flagged for manual review.
-- [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) - Open-source (MIT) zero-dependency Node.js command-line validator for Shopify and WooCommerce CSVs saved through Excel. Flags 1.23E+11 scientific-notation barcodes, stripped UPC/EAN leading zeros, European semicolon/comma-decimal prices, UTF-8 BOM header drift, formula injection, and variant conflicts before upload.
+- ![GHStars](https://img.shields.io/github/stars/ww1049282751/shopify-csv-preflight?style&logo=github&label) [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) - Checks Shopify and WooCommerce CSV files after editing in Excel. Flags barcodes in scientific notation, UPCs that may have lost leading zeros, and prices with decimal commas. Free, MIT-licensed command-line tool for Node.js 18+.
 
 ## Art
 
