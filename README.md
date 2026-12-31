@@ -83,6 +83,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 ## Templates
 
 - ![GHStars](https://img.shields.io/github/stars/TMailletFR/ProjectEngine?style&logo=github&label) [ProjectEngine](https://github.com/TMailletFR/ProjectEngine) - Open-source scheduling engine for Excel. Dependencies, calendars, and constraints calculate the critical path, float, Gantt, dashboard, and S-curve.
+- ![GHStars](https://img.shields.io/github/stars/jarbaslabs/calibration-tracker?style&logo=github&label) [Gage R&R Excel template](https://jarbaslabs.dev/calibration/gage-rr-excel-template/) - Average & Range gage R&R study (AIAG MSA, up to 10 parts x 3 operators x 3 trials) built from live worksheet formulas: type readings into the yellow cells and EV, AV, GRR, PV, %GRR, %Tolerance and ndc recalculate, with conditional formatting on ranges above the control limit. No macros. [Direct .xlsx download](https://jarbaslabs.dev/calibration/gage-rr-excel-template/gage-rr-excel-template.xlsx); MIT [source](https://github.com/jarbaslabs/calibration-tracker).
 
 ## Examples
 
