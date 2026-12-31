@@ -11,7 +11,7 @@ When suggesting a resource, start with this question: **What makes it exceptiona
 - **Exceptional examples and art** that make you think, "How did they make this in Excel?!" This could be inventive models, visualisations, simulations, games or artwork. Outstanding execution can also earn a place when the techniques are familiar.
 - **Formulas and data pipelines** that offer an especially useful or elegant approach to working in Excel, including reusable functions and Power Query workflows.
 - **Learning resources** that stand out for their clarity, depth, originality or practical value.
-- **External tools** that meaningfully improve working with Excel files or moving data into and out of Excel.
+- **External tools** that solve a specific problem in working with Excel workbooks or moving data into or out of Excel. [File format support alone is insufficient](CONTRIBUTION.md#is-your-tool-an-excel-tool).
 - **Development resources** that offer substantial value for building Excel integrations, functions and add-ins, or working with workbook files.
 
 Tools primarily aimed at VBA developers belong in [awesome-vba](https://github.com/sancarn/awesome-vba). Using VBA does not itself disqualify a resource here: a VBA-powered workbook or add-in can still be valuable to Excel users. For showcases, consider how Excel's spreadsheet or visual features contribute to the achievement.
@@ -63,6 +63,10 @@ Resources need not be perfect or feature-complete. Assess whether limitations un
 Keep the merit decision separate from improvement feedback. Fixing access, compatibility or implementation problems may allow reconsideration, but does not automatically make a resource awesome.
 
 ## Reviewing a submission
+
+Check [Excel relevance](CONTRIBUTION.md#is-your-tool-an-excel-tool) before judging quality. Identify the Excel problem that makes the tool worth considering. Requiring XLSX input or respecting workbook metadata during import is insufficient on its own. Import, recovery and integration tools can qualify when working with Excel files or bringing data into Excel is itself the problem they solve.
+
+Apply the current criteria to each submission. An existing listing alone does not establish a precedent for including similar tools.
 
 Use **include**, **exclude**, or **request changes** for each proposed resource and explain why. If you request changes, say what would make the submission worth reconsidering. Avoid “pass” as a verdict because readers can take it to mean either approval or rejection.
 
