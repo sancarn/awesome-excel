@@ -108,6 +108,7 @@ We have a number of other awesome lists for Microsoft Office related topics:
 - [![o_paid]](#- "Free tier available; Pro is a one-time purchase") [Table to Excel (Export Button)](https://chromewebstore.google.com/detail/heiihlboddffjcbfmcfokgilkoecloph) - Browser extension for Chrome and Edge that exports supported web tables to XLSX or CSV, with automatic number and date conversion. Table processing runs locally in the browser.
 - [pdf2xlsx-checksum](https://github.com/GeunwooH/pdf2xlsx-checksum) - Open-source (MIT) Python command-line tool that converts ruled tables in PDFs to XLSX, one sheet per table, and adds a checksum sheet comparing each table's count and sum of numbers with the numbers read directly from the PDF text, so dropped or altered values are flagged. Scanned pages use OCR and are always flagged for manual review.
 - ![GHStars](https://img.shields.io/github/stars/ww1049282751/shopify-csv-preflight?style&logo=github&label) [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) - Checks Shopify and WooCommerce CSV files after editing in Excel. Flags barcodes in scientific notation, UPCs that may have lost leading zeros, and prices with decimal commas. Free, MIT-licensed command-line tool for Node.js 18+.
+- [BinaryTap CSV to Excel](https://binarytap.com/tools/csv-to-excel) - Free browser tool that converts CSV files to Excel workbooks, keeping ZIP codes and long IDs as text while storing ordinary numbers and amounts as numeric values. No registration.
 
 ## Art
 
